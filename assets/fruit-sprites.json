@@ -4,14 +4,14 @@
 			"image": "fruit-sprites.png",
 			"format": "RGBA8888",
 			"size": {
-				"w": 1380,
-				"h": 1202
+				"w": 1331,
+				"h": 1251
 			},
 			"scale": 1,
 			"frames": [
 				{
 					"filename": "background",
-					"rotated": true,
+					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
 						"w": 1200,
@@ -31,27 +31,6 @@
 					}
 				},
 				{
-					"filename": "ground",
-					"rotated": true,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 1200,
-						"h": 626
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 339,
-						"w": 1200,
-						"h": 287
-					},
-					"frame": {
-						"x": 963,
-						"y": 1,
-						"w": 1200,
-						"h": 287
-					}
-				},
-				{
 					"filename": "banana",
 					"rotated": false,
 					"trimmed": true,
@@ -66,36 +45,15 @@
 						"h": 128
 					},
 					"frame": {
-						"x": 1252,
+						"x": 1203,
 						"y": 1,
 						"w": 127,
 						"h": 128
 					}
 				},
 				{
-					"filename": "orange",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 128,
-						"h": 128
-					},
-					"spriteSourceSize": {
-						"x": 1,
-						"y": 5,
-						"w": 127,
-						"h": 123
-					},
-					"frame": {
-						"x": 1252,
-						"y": 131,
-						"w": 127,
-						"h": 123
-					}
-				},
-				{
 					"filename": "cherries",
-					"rotated": true,
+					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
 						"w": 128,
@@ -108,8 +66,8 @@
 						"h": 125
 					},
 					"frame": {
-						"x": 1252,
-						"y": 256,
+						"x": 1203,
+						"y": 379,
 						"w": 120,
 						"h": 125
 					}
@@ -129,10 +87,52 @@
 						"h": 121
 					},
 					"frame": {
-						"x": 1252,
-						"y": 378,
+						"x": 1203,
+						"y": 256,
 						"w": 123,
 						"h": 121
+					}
+				},
+				{
+					"filename": "ground",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1200,
+						"h": 626
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 339,
+						"w": 1200,
+						"h": 287
+					},
+					"frame": {
+						"x": 1,
+						"y": 963,
+						"w": 1200,
+						"h": 287
+					}
+				},
+				{
+					"filename": "orange",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 128,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 5,
+						"w": 127,
+						"h": 123
+					},
+					"frame": {
+						"x": 1203,
+						"y": 131,
+						"w": 127,
+						"h": 123
 					}
 				}
 			]
@@ -141,6 +141,6 @@
 	"meta": {
 		"app": "https://www.codeandweb.com/texturepacker",
 		"version": "3.0",
-		"smartupdate": "$TexturePacker:SmartUpdate:0d0bce26c10ae31fb56fffa698e98974:1f8e7cbe61cf17088e7b8ba8bd089be7:25f385b2bb08c04649fd253213a50a44$"
+		"smartupdate": "$TexturePacker:SmartUpdate:2e6b54d726ecfa80568a783745c09315:1f8e7cbe61cf17088e7b8ba8bd089be7:25f385b2bb08c04649fd253213a50a44$"
 	}
 }
